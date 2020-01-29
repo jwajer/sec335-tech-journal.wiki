@@ -1,0 +1,5 @@
+[Dnsrecon](https://tools.kali.org/information-gathering/dnsrecon) is a package in Kali that provides immense amounts of information gathering potential.  Dnsrecon is able to enumerate general DNS records for a domain, perform a PTR lookup for a given IP range or CIDR, and check cached DNS records for A, AAAA, and CNAME records for potential saved host name information.  Dnsrecon is able to do much more than this as well, which is detailed in the above link.
+
+Basic Syntax: Dnsrecon -d (DOMAIN NAME) -t (SEARCH TYPE) --xml (FILENAME) OR --csv (FILENAME) OR --json (FILENAME)
+
+In the lab, I ran the command Dnsrecon -d zenimax.com -t std --xml dnsrecon.xml, with which I was able to find multiple name servers for zenimax.com, which is hosted by Cloudflare.  I also found two MX records and two A records for running the command.
