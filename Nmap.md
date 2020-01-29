@@ -7,18 +7,18 @@ We used nmap in the lab in various different ways.  Listed below are some exampl
 [Nmap Help Page](https://nmap.org/book/man-briefoptions.html)
 
 Nmap -Pn -sS -T5 (IP SUBNET)
--Pn: Skip ping, assume all hosts are discovered
--sS: TCP SYN scan
--T5: Insane speed scan
+* Pn: Skip ping, assume all hosts are discovered
+* sS: TCP SYN scan
+* T5: Insane speed scan
 
 Nmap -sN -PS80 -iL hosts.txt
--sN: Ping scan, disables port scanning
--PS80: Specifies scanning on port 80
--iL: A file to pull IP addresses from
+* sN: Ping scan, disables port scanning
+* PS80: Specifies scanning on port 80
+* iL: A file to pull IP addresses from
 
 Nmap -Pn -sS -T5 -PS1-10000 -sV -iL hosts.txt
--PS1-10000: Scans ports 1-10000
--sV: Version detection for services discovered on open ports
+* PS1-10000: Scans ports 1-10000
+* sV: Version detection for services discovered on open ports
 
 Nmap -Pn -T5 -O (IP ADDRESS)
--O: Operating system information
+* O: Operating system information
