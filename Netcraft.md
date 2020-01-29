@@ -1,0 +1,3 @@
+[Netcraft](https://sitereport.netcraft.com/) is a very handy site that allows you to see many details about websites from across the Internet.  This includes their Netblock owner, name server information, as well as the technologies that their site is running, both client side and server-side.
+
+In the lab, we used Netcraft to search various sites to see what technologies that they were running.  In addition, we were able to discover who hosted the site, as well as some IP address information that would not be easily discover-able otherwise.  Netcraft is an incredible convenience and useful tool for penetration testing.
