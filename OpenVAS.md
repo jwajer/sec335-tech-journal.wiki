@@ -12,4 +12,7 @@ At this point, OpenVAS will be running, but additional steps are needed to condu
 1. Type iceweasel to open it from command prompt
 2. Navigate to https://127.0.0.1:gsad_port from_above and login with user: admin password: VM password
 3. Go to Configuration -> Targets and create a target entry for each vulnerable VM
-* 
+  * Name each target
+  * Use Manual and enter the IP information
+  * Select useful port options
+4. Go to Configuration -> Scan Configs and look at the default options
