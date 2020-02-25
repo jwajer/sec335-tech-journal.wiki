@@ -26,7 +26,7 @@ Second Target (192.168.135.yyy):
 * * * Path: http://192.168.135.yyy/phpmyadmin
 * * * Form id: input_username
 * * * Form action: index.php
-* * * Path: http://192.168.135.yyy/manual
+    * Path: http://192.168.135.yyy/manual
 * * * Form id: http://search.apache.org/
 * * Found multiple possible entries for SQL injection attacks on port 80, at least two dozen
 * * HTTP Trace is enabled
