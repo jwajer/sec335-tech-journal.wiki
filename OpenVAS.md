@@ -16,3 +16,11 @@ At this point, OpenVAS will be running, but additional steps are needed to condu
     * Use Manual and enter the IP information
     * Select useful port options
 4. Go to Configuration -> Scan Configs and look at the default options
+
+To conduct a scan using OpenVAS, follow the below steps:
+1. Go to Tasks -> Add New Task
+2. Name the task (ex. Target 1 Scan)
+3. Select the target
+4. Save and run
+
+At least on my VM setup, I got a 503 Error, which was related to the OpenVAS self-signed cert being expired.  An easy fix to this would be to change the date on the Kali VM to a date when the cert isn't expired and restart the openvas and Iceweasel services.
