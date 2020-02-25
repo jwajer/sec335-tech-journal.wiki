@@ -1,0 +1,1 @@
+[OpenVAS](https://www.openvas.org/), or the Open Vulnerability Assessment Scanner, is a software framework that provides a variety of tools to conduct vulnerability scanning.  It is also Open Source and all plugins for OpenVAS are written in NASL, which is the Nessus Attack Scripting Language.
