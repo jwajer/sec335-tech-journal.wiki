@@ -2,7 +2,7 @@
 
 First Target (192.168.135.128):
 * Nmap -sC discovery 192.168.135.128
-* * Failed to resolve “discovery”
+ * Failed to resolve “discovery”
 * * Ports 21, 22, 23, 25, 53, 80, 139, 445, 3306, 5432, 8009, and 8180 were open
 * * Trace is active on port 80
 * * Telnet and SSH are both open
